@@ -3,8 +3,6 @@ Sou Maria Cecília,
 
  ☁️ Business Consultant ☁️ Salesforce Consultant ☁️ Salesforce CORE Functional Analyst ☁️ QA ☁️ 
 
-☁️ Salesforce Community Leader Women in Tech, São Paulo ☁️
-
 ☁️ Instructor PMC - Salesforce Administrator ☁️
 
 - 🔭 TI
